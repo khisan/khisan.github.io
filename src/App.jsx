@@ -55,7 +55,7 @@ export default function App() {
         </a>
       </nav>
 
-      <div className="inline-flex items-center gap-2 px-4 py-2 bg-[#1E1F25] border border-[#33343A] rounded-full text-xs font-mono text-slate-300 mb-6 shadow-inner">
+      <div className="inline-flex items-center gap-2 px-4 py-2 bg-[#1E1F25] border border-[#33343A] rounded-br-2xl text-xs font-mono text-slate-300 mb-6 shadow-inner">
         <span className="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
         <span className="w-2.5 h-2.5 rounded-full bg-amber-500/80"></span>
         <span className="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
