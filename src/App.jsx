@@ -214,7 +214,7 @@ export default function App() {
                 rel="noopener noreferrer"
                 className="pt-4 border-t border-[#2E3038]/60 flex justify-between items-center"
               >
-                <span className="text-xs text-slate-500 font-medium">
+                <span className="text-xs text-slate-500 font-medium group-hover:text-indigo-400 transition-colors">
                   View details
                 </span>
                 <div className="w-9 h-9 rounded-full bg-[#252833] group-hover:bg-indigo-500 group-hover:text-slate-950 text-slate-300 flex items-center justify-center transition-all shadow-sm">
