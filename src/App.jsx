@@ -43,7 +43,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#121318] text-[#E2E2E9] font-sans pb-24 selection:bg-indigo-500 selection:text-white">
       {/* 1. M3 Floating Navigation Dock */}
-      <nav className="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-[#1E1F25]/90 backdrop-blur-md border border-[#33343A] px-6 py-3 rounded-full shadow-2xl flex items-center gap-6 text-sm font-medium">
+      <nav className="fixed bottom-6 inset-x-0 w-fit mx-auto z-50 bg-[#1E1F25]/90 backdrop-blur-md border border-[#33343A] px-6 py-3 rounded-full shadow-2xl flex items-center gap-6 text-sm font-medium">
         <a href="#hero" className="hover:text-indigo-400 transition-colors">
           Home
         </a>
