@@ -10,16 +10,17 @@ const projects = [
     tags: ["React Native", "Typescript"],
     image: "/projects/pqu.webp",
     imagePosition: "object-top",
+    href: "https://play.google.com/store/apps/details?id=id.siesta.app.pesantrenqu",
   },
   {
     id: 2,
-    title: "Manly Fashion Store",
-    category: "E-Commerce",
+    title: "Enterprise Infrastructure Loan Management System",
+    category: "Financial & Enterprise Web App",
     description:
-      "Website e-commerce pakaian pria minimalis dengan tampilan responsif.",
-    tags: ["HTML & CSS", "JavaScript"],
-    image:
-      "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=800&auto=format&fit=crop",
+      "Sistem manajemen pinjaman terintegrasi untuk pembiayaan infrastruktur, mencakup pengelolaan agunan (Collateral & Guarantor), pencairan dana (Disbursement), pembuatan faktur (Invoice Creation), hingga pelunasan kredit (Loan Settlement).",
+    tags: ["Mendix", "PostgreSQL", "Rest API"],
+    image: "/projects/iif home page.png",
+    href: "https://app-portal-accp.apps.ap-5a.mendixcloud.com/",
   },
 ]
 
@@ -51,12 +52,6 @@ export default function App() {
         </a>
         <a href="#projects" className="hover:text-indigo-400 transition-colors">
           Projects
-        </a>
-        <a
-          href="#contact"
-          className="px-4 py-1.5 bg-indigo-500 hover:bg-indigo-400 text-slate-950 font-semibold rounded-full transition-all shadow-md"
-        >
-          Contact
         </a>
       </nav>
 
@@ -213,7 +208,12 @@ export default function App() {
               </div>
 
               {/* Card Action */}
-              <div className="pt-4 border-t border-[#2E3038]/60 flex justify-between items-center">
+              <a
+                href={project.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="pt-4 border-t border-[#2E3038]/60 flex justify-between items-center"
+              >
                 <span className="text-xs text-slate-500 font-medium">
                   View details
                 </span>
@@ -225,7 +225,7 @@ export default function App() {
                     arrow_outward
                   </span>
                 </div>
-              </div>
+              </a>
             </div>
           ))}
         </div>
