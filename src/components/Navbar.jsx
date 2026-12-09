@@ -37,7 +37,7 @@ export function Navbar({ variant = "home" }) {
         {isHome ? (
           <a
             href="/cv_resume.pdf"
-            download="CV_Khisan.pdf"
+            download="CV_Khisan Ihza Wahyu Rifaldi.pdf"
             className="inline-flex shrink-0 items-center gap-2 rounded-md border border-[#3a3f4b] bg-[#1f232b] px-3 sm:px-4 py-2 text-[11px] sm:text-xs font-medium text-stone-200 hover:bg-[#2a2f39] hover:text-white transition-colors"
           >
             <span className="text-emerald-400">$</span>
