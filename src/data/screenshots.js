@@ -4,7 +4,7 @@ export const screenshots = [
     projectId: 2,
     project: "Enterprise Infrastructure Loan Management System",
     title: "Enterprise loan homepage",
-    src: "/projects/iif%20home%20page.png",
+    src: "/projects/home-iif.jpg",
     alt: "Enterprise infrastructure loan management homepage",
     caption:
       "Public landing page for infrastructure financing and enterprise loan workflows.",

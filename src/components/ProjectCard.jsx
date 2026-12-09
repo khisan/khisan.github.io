@@ -9,7 +9,11 @@ export function ProjectCard({ project }) {
             <img
               src={project.thumbnail}
               alt={`${project.name} preview`}
-              className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+              className={`w-full h-full ${
+                project.imageFit === "cover"
+                  ? "object-cover"
+                  : "object-contain p-6"
+              } transition-transform duration-300 group-hover:scale-[1.02]`}
               loading="lazy"
             />
           ) : (

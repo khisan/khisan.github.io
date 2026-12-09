@@ -31,40 +31,45 @@ export const projects = [
   },
   {
     id: 2,
-    slug: "tripco",
-    name: "Tripco",
-    tagline: "Travel smarter, together.",
+    slug: "iif",
+    name: "Enterprise Infrastructure Loan Management System",
+    tagline:
+      "A comprehensive platform for managing infrastructure financing and enterprise loans.",
     category: "Web App",
     type: "Web App",
-    client: "Tripco Inc.",
-    year: "2025",
-    iconText: "",
-    iconBg: "#080808",
+    client: "PT. Indonesia Infrastructure Finance",
+    year: "2025-2026",
+    iconText: "l",
+    iconBg: "orange",
     iconFg: "#FFFFFF",
-    thumbnail: "",
-    preview: "",
+    thumbnail: "/projects/logo-iif.png",
+    preview: "/projects/home-iif.jpeg",
     gallery: [
       {
-        src: "",
-        caption:
-          "Dashboard overview — A clean analytics view for trip planning and collaboration.",
+        src: "/projects/login-iif.jpeg",
       },
       {
-        src: "",
-        caption:
-          "Itinerary builder — Simple drag-and-drop planning with a focus on clarity.",
+        src: "/projects/collateral-iif.jpeg",
+      },
+      {
+        src: "/projects/invoice-iif.jpeg",
+      },
+      {
+        src: "/projects/disbursement-iif.jpeg",
+      },
+      {
+        src: "/projects/guarantor-iif.jpeg",
+      },
+      {
+        src: "/projects/billing-iif.jpeg",
       },
     ],
     overview: {
       about:
-        "Tripco is a collaborative trip planning platform that helps groups organize itineraries, budgets, and bookings in one place.",
-      problem:
-        "Group travel planning is scattered across chats, docs, and spreadsheets, making coordination slow and confusing.",
-      solution:
-        "A single, structured workspace with shared itineraries, real-time updates, and a calm interface that keeps everyone aligned.",
+        "The Enterprise Infrastructure Loan Management System is a comprehensive platform designed to streamline the management of infrastructure financing and enterprise loans. It provides a user-friendly interface for administrators, loan officers, and clients to efficiently handle loan applications, approvals, and disbursements.",
     },
-    techStack: ["React", "Tailwind CSS", "JavaScript"],
-    href: "#",
+    techStack: ["Mendix", "CSS", "PostgreSQL", "REST API", "JavaScript"],
+    href: "https://app-portal-accp.apps.ap-5a.mendixcloud.com/",
   },
 ]
 

@@ -119,7 +119,7 @@ export function ProjectDetailPage() {
               className={`grid gap-3 sm:gap-4 ${
                 isMobileApp
                   ? "grid-cols-3"
-                  : "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"
+                  : "grid-cols-1 md:grid-cols-2"
               }`}
             >
               {images.map((item, index) => (
@@ -137,7 +137,7 @@ export function ProjectDetailPage() {
                       className={`w-full h-auto block ${
                         isMobileApp
                           ? ""
-                          : "max-h-[320px] object-cover object-top"
+                          : "max-h-[560px] object-cover object-top"
                       }`}
                       loading="lazy"
                     />

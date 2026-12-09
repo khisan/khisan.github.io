@@ -18,7 +18,8 @@ export function Navbar({ variant = "home" }) {
 
         {isHome ? (
           <a
-            href="#"
+            href="/cv_resume.pdf"
+            download="CV_Khisan.pdf"
             className="inline-flex items-center justify-center rounded-full bg-[#050505] px-6 py-2 text-xs font-medium text-white hover:bg-[#1a1a1a] transition-colors"
           >
             Download CV
