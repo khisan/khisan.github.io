@@ -47,10 +47,12 @@ export function ProjectDetailPage() {
         {/* Project header */}
         <section className="mb-10">
           <div
-            className="w-12 h-12 rounded-full flex items-center justify-center mb-4"
-            style={{ backgroundColor: project.iconBg || "#C8FF55" }}
+            className="w-12 h-12 rounded-full flex items-center justify-center mb-4 overflow-hidden"
+            style={{ backgroundColor: project.iconSrc ? "transparent" : (project.iconBg || "#C8FF55") }}
           >
-            {project.iconText ? (
+            {project.iconSrc ? (
+              <img src={project.iconSrc} alt="" className="w-12 h-12" aria-hidden="true" />
+            ) : project.iconText ? (
               <span
                 className="text-[20px] font-bold italic leading-7"
                 style={{ color: project.iconFg || "#080808" }}

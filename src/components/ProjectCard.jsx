@@ -40,10 +40,12 @@ export function ProjectCard({ project }) {
       <div className="flex items-center justify-between gap-4 px-1">
         <div className="flex items-center gap-2 min-w-0">
           <div
-            className="w-6 h-6 rounded-full flex items-center justify-center shrink-0"
-            style={{ backgroundColor: project.iconBg || "#C8FF55" }}
+            className="w-6 h-6 rounded-full flex items-center justify-center shrink-0 overflow-hidden"
+            style={{ backgroundColor: project.iconSrc ? "transparent" : (project.iconBg || "#C8FF55") }}
           >
-            {project.iconText ? (
+            {project.iconSrc ? (
+              <img src={project.iconSrc} alt="" className="w-6 h-6" aria-hidden="true" />
+            ) : project.iconText ? (
               <span
                 className="text-[12px] font-medium italic"
                 style={{ color: project.iconFg || "#080808" }}

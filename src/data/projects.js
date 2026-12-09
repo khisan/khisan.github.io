@@ -72,46 +72,50 @@ export const projects = [
     href: "https://app-portal-accp.apps.ap-5a.mendixcloud.com/",
   },
   {
-    id: 2,
-    slug: "loan-system",
-    name: "Enterprise Loan Management System",
+    id: 3,
+    slug: "loan-hub",
+    name: "LoanHub",
     tagline:
       "End-to-end lending platform with maker-checker approvals, digital invoice PDFs, and full audit trails.",
     category: "Web App",
     type: "Full-Stack Web App",
     client: "Personal Project",
     year: "2026",
-    iconText: "L",
+    iconText: "l",
     iconBg: "blue",
     iconFg: "#FFFFFF",
-    thumbnail: "/projects/logo-iif.png",
-    preview: "/projects/home-iif.jpeg",
+    thumbnail: "/loanhub-icon.svg",
+    preview: "/projects/home-loan.png",
     gallery: [
       {
-        src: "/projects/login-iif.jpeg",
+        src: "/projects/customer-loan.png",
       },
       {
-        src: "/projects/collateral-iif.jpeg",
+        src: "/projects/add_customer-loan.png",
       },
       {
-        src: "/projects/invoice-iif.jpeg",
+        src: "/projects/detail_customer-loan.png",
       },
       {
-        src: "/projects/disbursement-iif.jpeg",
+        src: "/projects/approval-loan.png",
       },
       {
-        src: "/projects/guarantor-iif.jpeg",
+        src: "/projects/detail_approval-loan.png",
       },
       {
-        src: "/projects/billing-iif.jpeg",
+        src: "/projects/audit_trail-loan.png",
+      },
+      {
+        src: "/projects/detail_audit_trail-loan.png",
       },
     ],
     overview: {
       about:
-        "The Enterprise Infrastructure Loan Management System is a comprehensive platform designed to streamline the management of infrastructure financing and enterprise loans. It provides a user-friendly interface for administrators, loan officers, and clients to efficiently handle loan applications, approvals, and disbursements.",
+        "LoanHub is a full-stack loan management platform for handling customers, loans, collaterals, guarantors, invoices, and disbursements. It includes maker-checker approval workflows, role-based access, audit trails, and a React dashboard connected to a Spring Boot + PostgreSQL backend.",
     },
-    techStack: ["Mendix", "CSS", "PostgreSQL", "REST API", "JavaScript"],
-    href: "https://app-portal-accp.apps.ap-5a.mendixcloud.com/",
+    techStack: ["React", "Vite", "Tailwind CSS", "Spring Boot", "PostgreSQL"],
+    href: "https://finance-dashboard.khisan8.workers.dev",
+    linkLabel: "View app",
   },
 ]
 
