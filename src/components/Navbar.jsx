@@ -5,6 +5,20 @@ export function Navbar({ variant = "home" }) {
   const location = useLocation()
   const path = location.pathname === "/" ? "~" : `~${location.pathname}`
 
+  const handleDownloadCv = async () => {
+    const response = await fetch("/cv_resume.pdf")
+    const blob = await response.blob()
+    const url = URL.createObjectURL(blob)
+
+    const link = document.createElement("a")
+    link.href = url
+    link.download = "CV_Khisan Ihza Wahyu Rifaldi.pdf"
+    document.body.appendChild(link)
+    link.click()
+    link.remove()
+    URL.revokeObjectURL(url)
+  }
+
   return (
     <header className="sticky top-0 z-40 border-b border-[#2f3542] bg-[#16181d] font-mono">
       <div
@@ -36,9 +50,10 @@ export function Navbar({ variant = "home" }) {
 
         {isHome ? (
           <a
-            href="/cv_resume.pdf"
-            download="CV_Khisan Ihza Wahyu Rifaldi.pdf"
-            className="inline-flex shrink-0 items-center gap-2 rounded-md border border-[#3a3f4b] bg-[#1f232b] px-3 sm:px-4 py-2 text-[11px] sm:text-xs font-medium text-stone-200 hover:bg-[#2a2f39] hover:text-white transition-colors"
+            // href="/cv_resume.pdf"
+            // download="CV_Khisan Ihza Wahyu Rifaldi.pdf"
+            onClick={handleDownloadCv}
+            className="cursor-pointer inline-flex shrink-0 items-center gap-2 rounded-md border border-[#3a3f4b] bg-[#1f232b] px-3 sm:px-4 py-2 text-[11px] sm:text-xs font-medium text-stone-200 hover:bg-[#2a2f39] hover:text-white transition-colors"
           >
             <span className="text-emerald-400">$</span>
             <span>Download CV</span>
