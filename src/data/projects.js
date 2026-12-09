@@ -71,6 +71,48 @@ export const projects = [
     techStack: ["Mendix", "CSS", "PostgreSQL", "REST API", "JavaScript"],
     href: "https://app-portal-accp.apps.ap-5a.mendixcloud.com/",
   },
+  {
+    id: 2,
+    slug: "loan-system",
+    name: "Enterprise Loan Management System",
+    tagline:
+      "End-to-end lending platform with maker-checker approvals, digital invoice PDFs, and full audit trails.",
+    category: "Web App",
+    type: "Full-Stack Web App",
+    client: "Personal Project",
+    year: "2026",
+    iconText: "L",
+    iconBg: "blue",
+    iconFg: "#FFFFFF",
+    thumbnail: "/projects/logo-iif.png",
+    preview: "/projects/home-iif.jpeg",
+    gallery: [
+      {
+        src: "/projects/login-iif.jpeg",
+      },
+      {
+        src: "/projects/collateral-iif.jpeg",
+      },
+      {
+        src: "/projects/invoice-iif.jpeg",
+      },
+      {
+        src: "/projects/disbursement-iif.jpeg",
+      },
+      {
+        src: "/projects/guarantor-iif.jpeg",
+      },
+      {
+        src: "/projects/billing-iif.jpeg",
+      },
+    ],
+    overview: {
+      about:
+        "The Enterprise Infrastructure Loan Management System is a comprehensive platform designed to streamline the management of infrastructure financing and enterprise loans. It provides a user-friendly interface for administrators, loan officers, and clients to efficiently handle loan applications, approvals, and disbursements.",
+    },
+    techStack: ["Mendix", "CSS", "PostgreSQL", "REST API", "JavaScript"],
+    href: "https://app-portal-accp.apps.ap-5a.mendixcloud.com/",
+  },
 ]
 
 export const categories = ["All", "Web App", "Mobile App"]

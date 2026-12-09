@@ -43,7 +43,7 @@ export function ProjectDetailPage() {
     <div className="min-h-screen bg-white text-[#080808]">
       <Navbar variant="detail" />
 
-      <main className="mx-auto max-w-[1024px] px-8 py-12">
+      <main className="mx-auto max-w-[1152px] px-8 py-12">
         {/* Project header */}
         <section className="mb-10">
           <div
@@ -117,9 +117,7 @@ export function ProjectDetailPage() {
           <section aria-label="Project screenshots">
             <div
               className={`grid gap-3 sm:gap-4 ${
-                isMobileApp
-                  ? "grid-cols-3"
-                  : "grid-cols-1 md:grid-cols-2"
+                isMobileApp ? "grid-cols-3" : "grid-cols-1 md:grid-cols-2"
               }`}
             >
               {images.map((item, index) => (
