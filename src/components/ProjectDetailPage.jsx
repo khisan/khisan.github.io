@@ -1,9 +1,12 @@
+import { useState } from "react"
 import { Link, useParams } from "react-router-dom"
 import { Navbar } from "./Navbar"
+import { ImageLightbox } from "./ImageLightbox"
 import { projects } from "../data/projects"
 
 export function ProjectDetailPage() {
   const { slug } = useParams()
+  const [lightboxIndex, setLightboxIndex] = useState(null)
   const project = projects.find((p) => p.slug === slug)
 
   if (!project) {
@@ -37,6 +40,12 @@ export function ProjectDetailPage() {
     ...galleryItems,
   ].filter((item) => item.src)
 
+  const lightboxImages = images.map((item, index) => ({
+    src: item.src,
+    alt: item.caption || `${project.name} screenshot ${index + 1}`,
+    caption: item.caption || "",
+  }))
+
   const isMobileApp = project.category === "Mobile App"
 
   return (
@@ -48,10 +57,19 @@ export function ProjectDetailPage() {
         <section className="mb-10">
           <div
             className="w-12 h-12 rounded-full flex items-center justify-center mb-4 overflow-hidden"
-            style={{ backgroundColor: project.iconSrc ? "transparent" : (project.iconBg || "#C8FF55") }}
+            style={{
+              backgroundColor: project.iconSrc
+                ? "transparent"
+                : project.iconBg || "#C8FF55",
+            }}
           >
             {project.iconSrc ? (
-              <img src={project.iconSrc} alt="" className="w-12 h-12" aria-hidden="true" />
+              <img
+                src={project.iconSrc}
+                alt=""
+                className="w-12 h-12"
+                aria-hidden="true"
+              />
             ) : project.iconText ? (
               <span
                 className="text-[20px] font-bold italic leading-7"
@@ -127,21 +145,46 @@ export function ProjectDetailPage() {
                   key={index}
                   className="bg-[#F3F3F3] rounded-xl p-2 sm:p-3"
                 >
-                  <div className="rounded-lg overflow-hidden border border-[#E7E7E7] bg-white">
-                    <img
-                      src={item.src}
-                      alt={
-                        item.caption ||
-                        `${project.name} screenshot ${index + 1}`
-                      }
-                      className={`w-full h-auto block ${
-                        isMobileApp
-                          ? ""
-                          : "max-h-[560px] object-cover object-top"
-                      }`}
-                      loading="lazy"
-                    />
-                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setLightboxIndex(index)}
+                    aria-label={`Zoom screenshot: ${
+                      item.caption || `${project.name} screenshot ${index + 1}`
+                    }`}
+                    className="group relative block w-full cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#080808]"
+                  >
+                    <div className="rounded-lg overflow-hidden border border-[#E7E7E7] bg-white">
+                      <img
+                        src={item.src}
+                        alt={
+                          item.caption ||
+                          `${project.name} screenshot ${index + 1}`
+                        }
+                        className={`w-full h-auto block transition-transform duration-300 group-hover:scale-[1.01] ${
+                          isMobileApp
+                            ? ""
+                            : "max-h-[560px] object-cover object-top"
+                        }`}
+                        loading="lazy"
+                      />
+                    </div>
+                    <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-[#080808]/80 px-2.5 py-1 text-[11px] font-medium text-white opacity-0 backdrop-blur-sm transition-opacity duration-200 group-hover:opacity-100">
+                      <svg
+                        width="12"
+                        height="12"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        aria-hidden="true"
+                      >
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.3-4.3M11 8v6M8 11h6" />
+                      </svg>
+                      Zoom
+                    </span>
+                  </button>
                   {item.caption && (
                     <figcaption className="mt-3 text-[12px] leading-5 text-[#555555]">
                       {item.caption}
@@ -175,6 +218,15 @@ export function ProjectDetailPage() {
             </div>
           )}
         </section>
+
+        {lightboxIndex !== null && (
+          <ImageLightbox
+            images={lightboxImages}
+            index={lightboxIndex}
+            onClose={() => setLightboxIndex(null)}
+            onNavigate={setLightboxIndex}
+          />
+        )}
       </main>
     </div>
   )
@@ -197,7 +249,9 @@ function TextBlock({ title, text }) {
       <h2 className="text-[18px] leading-[26px] font-bold tracking-[-0.2px] text-[#080808]">
         {title}
       </h2>
-      <p className="mt-3 text-sm leading-[22px] text-[#555555]">{text}</p>
+      <p className="mt-3 text-sm leading-[22px] text-[#555555] text-justify">
+        {text}
+      </p>
     </div>
   )
 }

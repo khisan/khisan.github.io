@@ -6,19 +6,19 @@ export const projects = [
     tagline: "One dashboard for santri, tahfiz, and tuition.",
     category: "Mobile App",
     type: "Mobile App",
-    client: "Solusi Infotech Semesta Indonesia",
+    client: "PT. Solusi Infotech Semesta Indonesia",
     year: "2023-2024",
     iconText: "p",
     iconBg: "#C8FF55",
     iconFg: "#080808",
-    thumbnail: "/projects/pqu-logo.png",
-    preview: "/projects/pqu-1.jpg",
+    thumbnail: "/projects/pqu/pqu-logo-rounded.png",
+    preview: "/projects/pqu/pqu-1.jpg",
     gallery: [
       {
-        src: "/projects/pqu-2.jpg",
+        src: "/projects/pqu/pqu-2.jpg",
       },
       {
-        src: "/projects/pqu-3.jpg",
+        src: "/projects/pqu/pqu-3.jpg",
       },
     ],
     overview: {
@@ -42,26 +42,26 @@ export const projects = [
     iconText: "l",
     iconBg: "orange",
     iconFg: "#FFFFFF",
-    thumbnail: "/projects/logo-iif.png",
-    preview: "/projects/home-iif.jpeg",
+    thumbnail: "/projects/iif/logo-iif-rounded.png",
+    preview: "/projects/iif/home-iif.jpeg",
     gallery: [
       {
-        src: "/projects/login-iif.jpeg",
+        src: "/projects/iif/login-iif.jpeg",
       },
       {
-        src: "/projects/collateral-iif.jpeg",
+        src: "/projects/iif/collateral-iif.jpeg",
       },
       {
-        src: "/projects/invoice-iif.jpeg",
+        src: "/projects/iif/invoice-iif.jpeg",
       },
       {
-        src: "/projects/disbursement-iif.jpeg",
+        src: "/projects/iif/disbursement-iif.jpeg",
       },
       {
-        src: "/projects/guarantor-iif.jpeg",
+        src: "/projects/iif/guarantor-iif.jpeg",
       },
       {
-        src: "/projects/billing-iif.jpeg",
+        src: "/projects/iif/billing-iif.jpeg",
       },
     ],
     overview: {
@@ -85,28 +85,28 @@ export const projects = [
     iconBg: "blue",
     iconFg: "#FFFFFF",
     thumbnail: "/loanhub-icon.svg",
-    preview: "/projects/home-loan.png",
+    preview: "/projects/loan/home-loan.png",
     gallery: [
       {
-        src: "/projects/customer-loan.png",
+        src: "/projects/loan/customer-loan.png",
       },
       {
-        src: "/projects/add_customer-loan.png",
+        src: "/projects/loan/add_customer-loan.png",
       },
       {
-        src: "/projects/detail_customer-loan.png",
+        src: "/projects/loan/detail_customer-loan.png",
       },
       {
-        src: "/projects/approval-loan.png",
+        src: "/projects/loan/approval-loan.png",
       },
       {
-        src: "/projects/detail_approval-loan.png",
+        src: "/projects/loan/detail_approval-loan.png",
       },
       {
-        src: "/projects/audit_trail-loan.png",
+        src: "/projects/loan/audit_trail-loan.png",
       },
       {
-        src: "/projects/detail_audit_trail-loan.png",
+        src: "/projects/loan/detail_audit_trail-loan.png",
       },
     ],
     overview: {
@@ -115,6 +115,66 @@ export const projects = [
     },
     techStack: ["React", "Vite", "Tailwind CSS", "Spring Boot", "PostgreSQL"],
     href: "https://finance-dashboard.khisan8.workers.dev",
+    linkLabel: "View app",
+  },
+  {
+    id: 4,
+    slug: "bon-voyage",
+    name: "Bon Voyage",
+    tagline:
+      "A couple's travel wishlist to plan, track, and revisit dream destinations together.",
+    category: "Web App",
+    type: "Web App",
+    client: "Personal Project",
+    year: "2026",
+    iconText: "b",
+    thumbnail: "/projects/bon-voyage/bon-voyage-icon.svg",
+    preview: "/projects/bon-voyage/bon-voyage_home.png",
+    gallery: [
+      {
+        src: "/projects/bon-voyage/bon-voyage_login.png",
+      },
+      {
+        src: "/projects/bon-voyage/bon-voyage_home.png",
+      },
+      {
+        src: "/projects/bon-voyage/bon-voyage_tanya_ai_start.png",
+      },
+      {
+        src: "/projects/bon-voyage/bon-voyage_tanya_ai_end.png",
+      },
+      {
+        src: "/projects/bon-voyage/bon-voyage_edit.png",
+      },
+      {
+        src: "/projects/bon-voyage/bon-voyage_detail.png",
+      },
+      {
+        src: "/projects/bon-voyage/bon-voyage_map.png",
+      },
+      {
+        src: "/projects/bon-voyage/bon-voyage_kelola.png",
+      },
+      {
+        src: "/projects/bon-voyage/bon-voyage_catur.png",
+      },
+      {
+        src: "/projects/bon-voyage/bon-voyage_settings.png",
+      },
+    ],
+    overview: {
+      about:
+        "Bon Voyage is a couple's travel wishlist web app for collecting dream destinations and turning them into real trips. Places can be added manually or imported from a spreadsheet, automatically enriched with maps links, coordinates, city/country, and photos, then tracked through wishlist, planned, and visited statuses. Editing is protected by Google login with a two-person allowlist (everyone else gets read-only access), data syncs two ways with Google Sheets and Supabase, an AI assistant can suggest new places and add them to the wishlist, and a two-player chess game is built in for downtime.",
+    },
+    techStack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "Cloudflare Workers",
+      "Google Sheets API",
+    ],
+    href: "https://bon-voyage-wishlist.khisan8.workers.dev/",
     linkLabel: "View app",
   },
 ]
